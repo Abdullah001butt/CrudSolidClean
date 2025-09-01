@@ -1,0 +1,6 @@
+@CrudSolidClean.Presentation_HostAddress = http://localhost:5009
+
+GET {{CrudSolidClean.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
